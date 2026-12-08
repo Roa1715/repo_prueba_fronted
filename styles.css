@@ -1,0 +1,6 @@
+/* ===== Hero: resplandor y líneas diagonales ===== */
+.hero-bg {
+  background-image:
+    radial-gradient(ellipse at top, rgb(255 179 71 / 0.25), transparent 60%),
+    repeating-linear-gradient(45deg, transparent 0 30px, rgb(255 255 255 / 0.03) 30px 31px);
+}
